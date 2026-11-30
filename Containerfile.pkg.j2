@@ -37,7 +37,8 @@ ENV CALIBRE_DBPATH="/config" \
 # libheif -> ffmpeg -> sdl2 -> mesa-libs -> llvm (~2.8 GB). Wand covers, PDF
 # rendering (ghostscript) and every ImageMagick coder still link without them.
 # pkg delete fails when no pattern matches, so list what is installed first.
-RUN pkg update && \
+RUN pkg-slim enable && \
+    pkg update && \
     pkg install -y ${PACKAGES} && \
     DROP=$(pkg query -g '%n' 'llvm[0-9]*' 'spirv-llvm-translator-*' 'gcc[0-9]*' binutils \
         'py3*-numpy' openblas boost-libs 'py3*-boost-libs' 2>/dev/null || true) && \
@@ -50,9 +51,7 @@ RUN pkg update && \
     pkg query '%v' ${PKG_NAME} > /app/version && \
     chown -R bsd:bsd /app /config /books && \
     pkg clean -ay && \
-    rm -rf /var/cache/pkg/* /var/db/pkg/repos/* && \
-    find /usr/local -name '*.a' -delete && \
-    rm -rf /usr/local/share/doc /usr/local/share/man /usr/local/include
+    rm -rf /var/cache/pkg/* /var/db/pkg/repos/*
 
 # Copy root filesystem
 COPY root/ /
