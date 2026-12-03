@@ -18,13 +18,38 @@ Calibre-Web is a web app providing a clean interface for browsing, reading, and 
 | **Source** | [https://github.com/janeczku/calibre-web](https://github.com/janeczku/calibre-web) |
 | **Website** | [https://github.com/janeczku/calibre-web](https://github.com/janeczku/calibre-web) |
 
-## Version Tags
-| Tag | Description | Best For |
-| :--- | :--- | :--- |
-| `pkg` | **FreeBSD Quarterly**. Uses stable, tested packages. | Alternative build. |
-| `latest` / `pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Most users — recommended. |
+## Initial Setup & Default Login
+
+The Web UI is available at `http://your-ip:8083`.
+
+**Default admin login:**
+* **Username:** `admin`
+* **Password:** `admin123`
+
+Change the default password immediately after signing in, or set `CALIBRE_ADMIN_PASSWORD` in your environment.
+
+If `/books` is empty on first boot, a clean starter `metadata.db` is created automatically and `/books` is pre-configured as your Calibre library with uploads enabled. If you mount an existing Calibre library containing `metadata.db` at `/books`, it is linked automatically on first boot.
+
+## Resetting a Forgotten Password
+
+`cps` is wrapped with `daemonless-cli` and `CALIBRE_DBPATH=/config` is set in the container environment, so you can reset any user's password directly as the `bsd` user:
+
+```sh
+podman exec -it calibre-web cps -s <user>:<pass>
+```
+
+## Included External Binaries
+
+* **Kepubify** (`/usr/local/bin/kepubify`) for EPUB-to-KEPUB conversion and **Unrar** (`/usr/local/bin/unrar`) for CBR comic extraction are installed and pre-configured in `/config/app.db`.
+
+## Migrating from LinuxServer (`lscr.io/linuxserver/calibre-web`)
+
+This image uses the same `/config` and `/books` volume layout as `linuxserver/calibre-web`. Copy your `/config` and `/books` directories to your FreeBSD host; on startup, the init script automatically updates Linux `/usr/bin/kepubify` and `/usr/bin/unrar` paths in `app.db` to `/usr/local/bin`.
+
+The image never changes ownership inside `/books`: the library must be writable by `PUID`/`PGID`. A library carried over from LinuxServer is owned by the `PUID` it ran with; use the same one here, or `chown -R` it once before the first start.
 
 ## Prerequisites
+
 Before deploying, ensure your host environment is ready. See the [Quick Start Guide](https://daemonless.io/guides/quick-start) for host setup instructions.
 
 ## Deployment
@@ -117,6 +142,14 @@ Save the files above, then run `appjail-director up`.
 >
 > To avoid exposing ports, just remove the `expose` option in your `appjail-director.yml` or from your command-line arguments.
 
+### Fjord
+
+Install and manage **Calibre-Web** on FreeBSD with [fjord](https://fjord.daemonless.io):
+
+```bash
+fjord install calibre-web
+```
+
 ### Bastille
 
 > [!WARNING]
@@ -168,36 +201,11 @@ Open `http://<server>:8083` from another machine (the server's own browser can't
 |------|----------|-------------|
 | `8083` | TCP | Web UI |
 
-## Initial Setup & Default Login
-
-The Web UI is available at `http://your-ip:8083`.
-
-**Default admin login:**
-* **Username:** `admin`
-* **Password:** `admin123`
-
-Change the default password immediately after signing in, or set `CALIBRE_ADMIN_PASSWORD` in your environment.
-
-If `/books` is empty on first boot, a clean starter `metadata.db` is created automatically and `/books` is pre-configured as your Calibre library with uploads enabled. If you mount an existing Calibre library containing `metadata.db` at `/books`, it is linked automatically on first boot.
-
-## Resetting a Forgotten Password
-
-`cps` is wrapped with `daemonless-cli` and `CALIBRE_DBPATH=/config` is set in the container environment, so you can reset any user's password directly as the `bsd` user:
-
-```sh
-podman exec -it calibre-web cps -s <user>:<pass>
-```
-
-## Included External Binaries
-
-* **Kepubify** (`/usr/local/bin/kepubify`) for EPUB-to-KEPUB conversion and **Unrar** (`/usr/local/bin/unrar`) for CBR comic extraction are installed and pre-configured in `/config/app.db`.
-
-## Migrating from LinuxServer (`lscr.io/linuxserver/calibre-web`)
-
-This image uses the same `/config` and `/books` volume layout as `linuxserver/calibre-web`. Copy your `/config` and `/books` directories to your FreeBSD host; on startup, the init script automatically updates Linux `/usr/bin/kepubify` and `/usr/bin/unrar` paths in `app.db` to `/usr/local/bin`.
-
-The image never changes ownership inside `/books`: the library must be writable by `PUID`/`PGID`. A library carried over from LinuxServer is owned by the `PUID` it ran with; use the same one here, or `chown -R` it once before the first start.
-
+## Version Tags
+| Tag | Description | Best For |
+| :--- | :--- | :--- |
+| `pkg` | **FreeBSD Quarterly**. Uses stable, tested packages. | Alternative build. |
+| `latest` / `pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Most users — recommended. |
 
 **Architectures:** amd64, aarch64
 **User:** `bsd` (UID/GID via PUID/PGID, defaults to 1000:1000)
