@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-06T22:20:50Z",
+  "generated": "2026-12-15T10:43:23Z",
   "image": "calibre-web",
   "tags": {
     "pkg-aarch64": {
       "app_version": "0.6.27_2",
       "arch": "aarch64",
-      "generated": "2026-12-06T22:18:41Z",
+      "generated": "2026-12-15T10:40:13Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -2411,7 +2411,7 @@
     "pkg-latest-aarch64": {
       "app_version": "0.6.27_2",
       "arch": "aarch64",
-      "generated": "2026-12-06T22:18:45Z",
+      "generated": "2026-12-15T10:40:17Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -2787,7 +2787,7 @@
               "MIT"
             ],
             "name": "fontconfig",
-            "version": "2.18.3_1,1"
+            "version": "2.18.4,1"
           },
           {
             "licenses": [
@@ -2890,7 +2890,7 @@
               "MIT"
             ],
             "name": "harfbuzz",
-            "version": "15.0.0_1"
+            "version": "15.2.0_1"
           },
           {
             "licenses": [
@@ -3699,7 +3699,7 @@
               "BSD3CLAUSE"
             ],
             "name": "py312-aioquic",
-            "version": "1.8.0"
+            "version": "1.9.1"
           },
           {
             "licenses": [
@@ -3757,7 +3757,7 @@
               "MPL20"
             ],
             "name": "py312-certifi",
-            "version": "2026.10.23"
+            "version": "2026.11.20"
           },
           {
             "licenses": [
@@ -3778,7 +3778,7 @@
               "MIT"
             ],
             "name": "py312-charset-normalizer",
-            "version": "3.5.2"
+            "version": "3.5.3"
           },
           {
             "licenses": [
@@ -3934,7 +3934,7 @@
               "BSD3CLAUSE"
             ],
             "name": "py312-lxml",
-            "version": "6.1.3_1"
+            "version": "6.2.1"
           },
           {
             "licenses": [
@@ -4013,7 +4013,7 @@
               "BSD3CLAUSE"
             ],
             "name": "py312-pylsqpack",
-            "version": "1.1.1"
+            "version": "1.1.2"
           },
           {
             "licenses": [
@@ -4112,7 +4112,7 @@
               "MIT"
             ],
             "name": "py312-sqlalchemy20",
-            "version": "2.0.57_1"
+            "version": "2.0.58"
           },
           {
             "licenses": [
@@ -4269,7 +4269,7 @@
               "BSD3CLAUSE"
             ],
             "name": "svt-av1",
-            "version": "4.3.0"
+            "version": "4.3.1"
           },
           {
             "licenses": [
@@ -4304,7 +4304,7 @@
               "APACHE20"
             ],
             "name": "vulkan-loader",
-            "version": "1.4.368"
+            "version": "1.4.369"
           },
           {
             "licenses": [
@@ -4471,7 +4471,7 @@
           {
             "name": "aioquic",
             "purl": "",
-            "version": "1.8.0"
+            "version": "1.9.1"
           },
           {
             "name": "anyio",
@@ -4511,7 +4511,7 @@
           {
             "name": "certifi",
             "purl": "",
-            "version": "2026.10.23"
+            "version": "2026.11.20"
           },
           {
             "name": "cffi",
@@ -4526,7 +4526,7 @@
           {
             "name": "charset-normalizer",
             "purl": "",
-            "version": "3.5.2"
+            "version": "3.5.3"
           },
           {
             "name": "click",
@@ -4616,7 +4616,7 @@
           {
             "name": "lxml",
             "purl": "",
-            "version": "6.1.3"
+            "version": "6.2.1"
           },
           {
             "name": "markupsafe",
@@ -4671,7 +4671,7 @@
           {
             "name": "pylsqpack",
             "purl": "",
-            "version": "1.1.1"
+            "version": "1.1.2"
           },
           {
             "name": "pyopenssl",
@@ -4741,7 +4741,7 @@
           {
             "name": "sqlalchemy",
             "purl": "",
-            "version": "2.0.57"
+            "version": "2.0.58"
           },
           {
             "name": "sqlite3",
