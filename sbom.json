@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-15T10:17:00Z",
+  "generated": "2026-12-17T11:28:20Z",
   "image": "calibre-web",
   "tags": {
     "pkg-amd64": {
       "app_version": "0.6.27_2",
       "arch": "amd64",
-      "generated": "2026-12-03T09:45:33Z",
+      "generated": "2026-12-17T11:27:17Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -84,7 +84,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-kerberos-lib",
-            "version": "15.1"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -203,7 +203,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.1p7"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -224,7 +224,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-utilities",
-            "version": "15.1p4"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -308,7 +308,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.134"
+            "version": "3.135"
           },
           {
             "licenses": [
@@ -550,14 +550,14 @@
               "MIT"
             ],
             "name": "jq",
-            "version": "1.8.2"
+            "version": "1.8.2_1"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "kepubify",
-            "version": "4.0.4_47"
+            "version": "4.0.4_48"
           },
           {
             "licenses": [
@@ -795,7 +795,7 @@
               "MIT"
             ],
             "name": "libfontenc",
-            "version": "1.1.9"
+            "version": "1.1.10"
           },
           {
             "licenses": [
@@ -1149,7 +1149,7 @@
               "BSD2CLAUSE"
             ],
             "name": "oniguruma",
-            "version": "6.9.10"
+            "version": "6.9.10_1"
           },
           {
             "licenses": [
@@ -1761,7 +1761,7 @@
               "GPLv2+"
             ],
             "name": "py312-unidecode",
-            "version": "1.3.7_1"
+            "version": "1.4.0"
           },
           {
             "licenses": [
@@ -2010,7 +2010,7 @@
           {
             "name": "stdlib",
             "purl": "",
-            "version": "v1.26.11"
+            "version": "v1.26.12"
           }
         ],
         "java": [],
@@ -2051,11 +2051,6 @@
             "name": "Jinja2",
             "purl": "",
             "version": "3.1.6"
-          },
-          {
-            "name": "Unidecode",
-            "purl": "",
-            "version": "1.3.7"
           },
           {
             "name": "WTForms",
@@ -2371,6 +2366,11 @@
             "name": "tzlocal",
             "purl": "",
             "version": "5.4.4"
+          },
+          {
+            "name": "unidecode",
+            "purl": "",
+            "version": "1.4.0"
           },
           {
             "name": "urllib3",
