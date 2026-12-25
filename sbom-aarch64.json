@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-15T10:43:23Z",
+  "generated": "2026-12-25T16:34:29Z",
   "image": "calibre-web",
   "tags": {
     "pkg-aarch64": {
       "app_version": "0.6.27_2",
       "arch": "aarch64",
-      "generated": "2026-12-15T10:40:13Z",
+      "generated": "2026-12-25T16:32:18Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -301,7 +301,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.134"
+            "version": "3.135"
           },
           {
             "licenses": [
@@ -550,7 +550,7 @@
               "MIT"
             ],
             "name": "kepubify",
-            "version": "4.0.4_47"
+            "version": "4.0.4_48"
           },
           {
             "licenses": [
@@ -788,7 +788,7 @@
               "MIT"
             ],
             "name": "libfontenc",
-            "version": "1.1.9"
+            "version": "1.1.10"
           },
           {
             "licenses": [
@@ -1234,7 +1234,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg-slim",
-            "version": "0.1.3"
+            "version": "0.1.4"
           },
           {
             "licenses": [
@@ -1754,7 +1754,7 @@
               "GPLv2+"
             ],
             "name": "py312-unidecode",
-            "version": "1.3.7_1"
+            "version": "1.4.0"
           },
           {
             "licenses": [
@@ -2003,7 +2003,7 @@
           {
             "name": "stdlib",
             "purl": "",
-            "version": "v1.26.11"
+            "version": "v1.26.12"
           }
         ],
         "java": [],
@@ -2044,11 +2044,6 @@
             "name": "Jinja2",
             "purl": "",
             "version": "3.1.6"
-          },
-          {
-            "name": "Unidecode",
-            "purl": "",
-            "version": "1.3.7"
           },
           {
             "name": "WTForms",
@@ -2366,6 +2361,11 @@
             "version": "5.4.4"
           },
           {
+            "name": "unidecode",
+            "purl": "",
+            "version": "1.4.0"
+          },
+          {
             "name": "urllib3",
             "purl": "",
             "version": "2.8.0"
@@ -2411,7 +2411,7 @@
     "pkg-latest-aarch64": {
       "app_version": "0.6.27_2",
       "arch": "aarch64",
-      "generated": "2026-12-15T10:40:17Z",
+      "generated": "2026-12-25T16:32:23Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -2707,7 +2707,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.134"
+            "version": "3.135"
           },
           {
             "licenses": [
@@ -2831,7 +2831,7 @@
               "AGPLv3"
             ],
             "name": "ghostscript10",
-            "version": "10.08.0_1"
+            "version": "10.08.1"
           },
           {
             "licenses": [
@@ -2846,6 +2846,17 @@
             ],
             "name": "glib",
             "version": "2.88.3_1,2"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE",
+              "MIT",
+              "APACHE20",
+              "BSD3CLAUSE",
+              "GPLv3+"
+            ],
+            "name": "glslang",
+            "version": "16.7.0_1"
           },
           {
             "licenses": [
@@ -2901,11 +2912,10 @@
           },
           {
             "licenses": [
-              "MIT",
-              "GPLv2+"
+              "GPL-2.0-or-later"
             ],
             "name": "hwdata",
-            "version": "0.413,1"
+            "version": "0.414,1"
           },
           {
             "licenses": [
@@ -2957,14 +2967,14 @@
               "MIT"
             ],
             "name": "kepubify",
-            "version": "4.0.4_47"
+            "version": "5.1.0"
           },
           {
             "licenses": [
               "LGPL20+"
             ],
             "name": "lame",
-            "version": "4.0_1"
+            "version": "4.1"
           },
           {
             "licenses": [
@@ -2978,7 +2988,7 @@
               "APACHE20"
             ],
             "name": "lerc",
-            "version": "4.3.0"
+            "version": "4.3.1"
           },
           {
             "licenses": [
@@ -3188,7 +3198,7 @@
               "MIT"
             ],
             "name": "libffi",
-            "version": "3.8.2"
+            "version": "3.8.3"
           },
           {
             "licenses": [
@@ -3203,7 +3213,7 @@
               "LGPL21+"
             ],
             "name": "libgcrypt",
-            "version": "1.12.4_1"
+            "version": "1.12.5"
           },
           {
             "licenses": [
@@ -3218,7 +3228,7 @@
               "APACHE20"
             ],
             "name": "libglvnd",
-            "version": "1.7.0"
+            "version": "1.7.1"
           },
           {
             "licenses": [
@@ -3226,14 +3236,14 @@
               "GPLv2"
             ],
             "name": "libgpg-error",
-            "version": "1.61_1"
+            "version": "1.62"
           },
           {
             "licenses": [
               "LGPL3+"
             ],
             "name": "libheif",
-            "version": "1.23.7_1"
+            "version": "1.23.7_2"
           },
           {
             "licenses": [
@@ -3305,7 +3315,7 @@
               "MIT"
             ],
             "name": "libpciaccess",
-            "version": "0.19"
+            "version": "0.19.1"
           },
           {
             "licenses": [
@@ -3334,7 +3344,7 @@
               "LGPL20"
             ],
             "name": "librsvg2-rust",
-            "version": "2.63.4_1"
+            "version": "2.63.4_2"
           },
           {
             "licenses": [
@@ -3379,7 +3389,7 @@
               "LGPL3+"
             ],
             "name": "libunistring",
-            "version": "1.4.2_1"
+            "version": "1.5"
           },
           {
             "licenses": [
@@ -3450,7 +3460,7 @@
               "MIT"
             ],
             "name": "libxkbcommon",
-            "version": "1.13.2_1"
+            "version": "1.13.3"
           },
           {
             "licenses": [
@@ -3499,7 +3509,7 @@
               "MIT"
             ],
             "name": "mesa-libs",
-            "version": "26.2.2_1"
+            "version": "26.2.2_2"
           },
           {
             "licenses": [
@@ -3534,7 +3544,7 @@
               "LGPL21"
             ],
             "name": "mpg123",
-            "version": "1.33.7_1"
+            "version": "1.34.0"
           },
           {
             "licenses": [
@@ -3605,14 +3615,14 @@
               "LGPL21+"
             ],
             "name": "pango",
-            "version": "1.58.2_1"
+            "version": "1.59.0"
           },
           {
             "licenses": [
               "BSD3CLAUSE"
             ],
             "name": "pcre2",
-            "version": "10.49_1"
+            "version": "10.50"
           },
           {
             "licenses": [
@@ -3641,7 +3651,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg-slim",
-            "version": "0.1.3"
+            "version": "0.1.4"
           },
           {
             "licenses": [
@@ -3699,7 +3709,7 @@
               "BSD3CLAUSE"
             ],
             "name": "py312-aioquic",
-            "version": "1.9.1"
+            "version": "1.9.3"
           },
           {
             "licenses": [
@@ -3713,7 +3723,7 @@
               "BSD3CLAUSE"
             ],
             "name": "py312-asgiref",
-            "version": "3.13.0"
+            "version": "3.14.0"
           },
           {
             "licenses": [
@@ -3793,7 +3803,7 @@
               "BSD3CLAUSE"
             ],
             "name": "py312-cryptography",
-            "version": "50.0.2_1,1"
+            "version": "51.0.1_1,1"
           },
           {
             "licenses": [
@@ -3885,14 +3895,14 @@
               "BSD3CLAUSE"
             ],
             "name": "py312-httpcore2",
-            "version": "2.16.0"
+            "version": "2.18.1"
           },
           {
             "licenses": [
               "BSD3CLAUSE"
             ],
             "name": "py312-httpx2",
-            "version": "2.16.0"
+            "version": "2.18.1"
           },
           {
             "licenses": [
@@ -3906,7 +3916,7 @@
               "BSD3CLAUSE"
             ],
             "name": "py312-idna",
-            "version": "3.20"
+            "version": "3.22"
           },
           {
             "licenses": [
@@ -3955,7 +3965,7 @@
               "MIT"
             ],
             "name": "py312-nh3",
-            "version": "0.3.8"
+            "version": "0.3.8_1"
           },
           {
             "licenses": [
@@ -3978,7 +3988,7 @@
               "APACHE20"
             ],
             "name": "py312-packaging",
-            "version": "26.3"
+            "version": "26.4"
           },
           {
             "licenses": [
@@ -4013,14 +4023,14 @@
               "BSD3CLAUSE"
             ],
             "name": "py312-pylsqpack",
-            "version": "1.1.2"
+            "version": "1.1.3"
           },
           {
             "licenses": [
               "APACHE20"
             ],
             "name": "py312-pyopenssl",
-            "version": "26.4.0_1,1"
+            "version": "26.5.1,1"
           },
           {
             "licenses": [
@@ -4112,7 +4122,7 @@
               "MIT"
             ],
             "name": "py312-sqlalchemy20",
-            "version": "2.0.58"
+            "version": "2.0.59"
           },
           {
             "licenses": [
@@ -4126,12 +4136,12 @@
               "APACHE20"
             ],
             "name": "py312-tornado",
-            "version": "6.6.1_1"
+            "version": "6.6.2"
           },
           {
             "licenses": [
               "MIT",
-              "APACHE20"
+              "Apache-2.0"
             ],
             "name": "py312-trio",
             "version": "0.35.0"
@@ -4162,7 +4172,7 @@
               "GPLv2+"
             ],
             "name": "py312-unidecode",
-            "version": "1.3.7_1"
+            "version": "1.4.0"
           },
           {
             "licenses": [
@@ -4176,7 +4186,7 @@
               "MIT"
             ],
             "name": "py312-wand",
-            "version": "0.7.2_1"
+            "version": "0.7.4"
           },
           {
             "licenses": [
@@ -4232,7 +4242,7 @@
               "APACHE20"
             ],
             "name": "shaderc",
-            "version": "2026.4_1"
+            "version": "2026.5"
           },
           {
             "licenses": [
@@ -4246,14 +4256,14 @@
               "APACHE20"
             ],
             "name": "spirv-tools",
-            "version": "2026.4"
+            "version": "2026.5"
           },
           {
             "licenses": [
               "PD"
             ],
             "name": "sqlite3",
-            "version": "3.54.1_1,1"
+            "version": "3.55.0,1"
           },
           {
             "licenses": [
@@ -4354,64 +4364,34 @@
               "BSD3CLAUSE"
             ],
             "name": "zstd",
-            "version": "1.5.7_3"
+            "version": "1.6.0_1"
           }
         ],
         "go": [
           {
-            "name": "github.com/bamiaux/rez",
+            "name": "github.com/pgaskin/htmlstream",
             "purl": "",
-            "version": "v0.0.0-20170731184118-29f4463c688b"
+            "version": "v0.0.4"
           },
           {
-            "name": "github.com/beevik/etree",
-            "purl": "",
-            "version": "v1.1.0"
-          },
-          {
-            "name": "github.com/kr/smartypants",
-            "purl": "",
-            "version": "v0.1.0"
-          },
-          {
-            "name": "github.com/mattn/go-sqlite3",
-            "purl": "",
-            "version": "v1.14.12"
-          },
-          {
-            "name": "github.com/pgaskin/kepubify/_/html",
-            "purl": "",
-            "version": "v0.0.0-20211223234002-6ee2cc632cdc"
-          },
-          {
-            "name": "github.com/pgaskin/kepubify/v4",
+            "name": "github.com/pgaskin/kepubify/v5",
             "purl": "",
             "version": ""
           },
           {
-            "name": "github.com/pgaskin/koboutils/v2",
-            "purl": "",
-            "version": "v2.1.2-0.20220306004009-a07e72ebae42"
-          },
-          {
             "name": "github.com/spf13/pflag",
             "purl": "",
-            "version": "v1.0.5"
-          },
-          {
-            "name": "golang.org/x/sync",
-            "purl": "",
-            "version": "v0.0.0-20210220032951-036812b2e83c"
+            "version": "v1.1.0"
           },
           {
             "name": "golang.org/x/text",
             "purl": "",
-            "version": "v0.3.6"
+            "version": "v0.43.0"
           },
           {
             "name": "stdlib",
             "purl": "",
-            "version": "v1.27.4"
+            "version": "v1.27.5"
           }
         ],
         "java": [],
@@ -4459,11 +4439,6 @@
             "version": "3.1.6"
           },
           {
-            "name": "Unidecode",
-            "purl": "",
-            "version": "1.3.7"
-          },
-          {
             "name": "WTForms",
             "purl": "",
             "version": "3.2.2"
@@ -4471,7 +4446,7 @@
           {
             "name": "aioquic",
             "purl": "",
-            "version": "1.9.1"
+            "version": "1.9.3"
           },
           {
             "name": "anyio",
@@ -4481,7 +4456,7 @@
           {
             "name": "asgiref",
             "purl": "",
-            "version": "3.13.0"
+            "version": "3.14.0"
           },
           {
             "name": "async-generator",
@@ -4536,7 +4511,7 @@
           {
             "name": "cryptography",
             "purl": "",
-            "version": "50.0.2"
+            "version": "51.0.1"
           },
           {
             "name": "dnspython",
@@ -4581,12 +4556,12 @@
           {
             "name": "httpcore2",
             "purl": "",
-            "version": "2.16.0"
+            "version": "2.18.1"
           },
           {
             "name": "httpx2",
             "purl": "",
-            "version": "2.16.0"
+            "version": "2.18.1"
           },
           {
             "name": "hyperframe",
@@ -4596,7 +4571,7 @@
           {
             "name": "idna",
             "purl": "",
-            "version": "3.20"
+            "version": "3.22"
           },
           {
             "name": "iso-639",
@@ -4646,7 +4621,7 @@
           {
             "name": "packaging",
             "purl": "",
-            "version": "26.3"
+            "version": "26.4"
           },
           {
             "name": "pyasn1",
@@ -4671,12 +4646,12 @@
           {
             "name": "pylsqpack",
             "purl": "",
-            "version": "1.1.2"
+            "version": "1.1.3"
           },
           {
             "name": "pyopenssl",
             "purl": "",
-            "version": "26.4.0"
+            "version": "26.5.1"
           },
           {
             "name": "pypdf",
@@ -4741,7 +4716,7 @@
           {
             "name": "sqlalchemy",
             "purl": "",
-            "version": "2.0.58"
+            "version": "2.0.59"
           },
           {
             "name": "sqlite3",
@@ -4751,7 +4726,7 @@
           {
             "name": "tornado",
             "purl": "",
-            "version": "6.6.1"
+            "version": "6.6.2"
           },
           {
             "name": "trio",
@@ -4774,6 +4749,11 @@
             "version": "5.4.5"
           },
           {
+            "name": "unidecode",
+            "purl": "",
+            "version": "1.4.0"
+          },
+          {
             "name": "urllib3",
             "purl": "",
             "version": "2.8.0"
@@ -4781,7 +4761,7 @@
           {
             "name": "wand",
             "purl": "",
-            "version": "0.7.2"
+            "version": "0.7.4"
           },
           {
             "name": "werkzeug",
@@ -4805,15 +4785,15 @@
       "source": "pkg",
       "summary": {
         "dotnet": 0,
-        "freebsd": 272,
-        "go": 11,
+        "freebsd": 273,
+        "go": 5,
         "java": 0,
         "node": 0,
         "php": 0,
         "python": 76,
         "ruby": 0,
         "rust": 0,
-        "total": 359
+        "total": 354
       }
     }
   }
