@@ -13,6 +13,9 @@ x-daemonless:
   appjail: true
   cli: [cps]
   community: "Discord:https://discord.gg/Kb9tkhecZT"
+  login:
+    user: "admin"
+    password: "admin123"
 
   docs:
     env:
