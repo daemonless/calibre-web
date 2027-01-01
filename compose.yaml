@@ -3,7 +3,7 @@ name: calibre-web
 x-daemonless:
   title: "Calibre-Web"
   icon: ":material-book-open-page-variant:"
-  category: "Media Servers"
+  category: "Media & Photos"
   description: "Calibre-Web is a web app providing a clean interface for browsing, reading, and downloading eBooks using an existing or new Calibre database."
   upstream_url: "https://github.com/janeczku/calibre-web"
   web_url: "https://github.com/janeczku/calibre-web"
